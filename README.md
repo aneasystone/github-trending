@@ -8,6 +8,8 @@
 
 ## All language
 
+* 【2026-12-10】[zed-industries / gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+* 【2026-12-10】[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 * 【2026-12-09】[hindsightai / hindsight](https://github.com/hindsightai/hindsight) - Hindsight: Agent Memory That Learns
 * 【2026-12-09】[PurpleDoubleD / locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 * 【2026-12-08】[RinDig / icm-architect](https://github.com/RinDig/icm-architect) - Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
@@ -57,6 +59,7 @@
 
 ## Java
 
+* 【2026-12-10】[LiteLDev / LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - The launcher for Minecraft: Bedrock Edition on Android
 * 【2026-12-09】[ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) - Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 * 【2026-12-08】[SysAdminDoc / HushGram](https://github.com/SysAdminDoc/HushGram) - HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73.
 * 【2026-12-08】[Leviidev / Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
@@ -74,6 +77,7 @@
 
 ## Python
 
+* 【2026-12-10】[majidmanzarpour / threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
 * 【2026-12-08】[andrewyng / openworker](https://github.com/andrewyng/openworker) - 
 * 【2026-12-08】[ethanplusai / sellbird](https://github.com/ethanplusai/sellbird) - Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
 * 【2026-12-08】[jaredpalmer / kev](https://github.com/jaredpalmer/kev) - Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
@@ -128,6 +132,7 @@
 
 ## Javascript
 
+* 【2026-12-10】[rorygallagher2024 / glasshouse](https://github.com/rorygallagher2024/glasshouse) - For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.
 * 【2026-11-08】[babygoton / WorkDaddy](https://github.com/babygoton/WorkDaddy) - WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。
 * 【2026-11-08】[cobusgreyling / grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a catalog you can paste into Grok Bot today.
 * 【2026-11-07】[HaD0Yun / CozyClay](https://github.com/HaD0Yun/CozyClay) - Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.
@@ -154,6 +159,7 @@
 
 ## Go
 
+* 【2026-12-10】[bex-co / bex](https://github.com/bex-co/bex) - The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 * 【2026-12-09】[egoist / mygo](https://github.com/egoist/mygo) - Develop desktop apps with native UI or web frontend in Go
 * 【2026-12-08】[jundizhou / easy-stock](https://github.com/jundizhou/easy-stock) - A股 AI 投研
 * 【2026-11-13】[databricks / cli](https://github.com/databricks/cli) - Databricks CLI
@@ -188,6 +194,7 @@
 
 ## C
 
+* 【2026-12-10】[bmdhacks / malisx2](https://github.com/bmdhacks/malisx2) - Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
 * 【2026-12-09】[dikeckaan / mu300-linux](https://github.com/dikeckaan/mu300-linux) - Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
 * 【2026-12-09】[armory3d / armory](https://github.com/armory3d/armory) - 3D Graphics Creation Tools
 * 【2026-12-09】[facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets
@@ -212,6 +219,7 @@
 
 ## C++
 
+* 【2026-12-10】[LingCore / WinShun](https://github.com/LingCore/WinShun) - Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
 * 【2026-12-08】[phforner0 / Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) - Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
 * 【2026-12-08】[incoai / splash](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.
 * 【2026-12-08】[yuan278501381 / Tools3000](https://github.com/yuan278501381/Tools3000) - Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.
@@ -251,6 +259,7 @@
 
 ## C#
 
+* 【2026-12-10】[KnifeLemon / Filee](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 * 【2026-12-08】[1848639272 / AzurAssistant](https://github.com/1848639272/AzurAssistant) - 蔚蓝助手（AzurAssistant）是一款基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。
 * 【2026-12-08】[teesofttech / SMSBridge](https://github.com/teesofttech/SMSBridge) - SMSBridge is a provider-agnostic .NET SDK for sending SMS through multiple providers with delivery tracking, inbound messages, and failover support.
 * 【2026-11-08】[ItsJokerZz / FPKGi](https://github.com/ItsJokerZz/FPKGi) - FPKGi is an open-source clone of the PKGi homebrew by Bucanero for PSP, Vita, and PS3. It retains the beloved functionality, UI, background image, and music while bringing the experience back to the latest console generations. It supports custom fake package (FPKG) content via .json files & more! It's ideal for game preservation and personal use.
@@ -270,6 +279,7 @@
 
 ## Html
 
+* 【2026-12-10】[open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
 * 【2026-12-09】[Ale7208 / Geometry-Dash-Webport](https://github.com/Ale7208/Geometry-Dash-Webport) - Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.
 * 【2026-12-08】[ZWD11 / house-plan-designer](https://github.com/ZWD11/house-plan-designer) - 一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型
 * 【2026-12-08】[eternity4719 / HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) - 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
@@ -305,6 +315,7 @@
 
 ## Unknown
 
+* 【2026-12-10】[robzilla10001 / SwitchPorts](https://github.com/robzilla10001/SwitchPorts) - List of Software Ported to Nintendo Switch
 * 【2026-12-08】[LottieFiles / motion-design-skill](https://github.com/LottieFiles/motion-design-skill) - Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI
 * 【2026-11-10】[github / copilot-app-for-beginners](https://github.com/github/copilot-app-for-beginners) - Learn how to get started using the GitHub Copilot app!
 * 【2026-11-07】[hudl / open-data](https://github.com/hudl/open-data) - Free football data from StatsBomb
