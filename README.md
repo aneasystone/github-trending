@@ -8,6 +8,7 @@
 
 ## All language
 
+* 【2026-12-12】[twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 * 【2026-12-11】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 * 【2026-12-10】[zed-industries / gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 * 【2026-12-10】[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
@@ -60,6 +61,7 @@
 
 ## Java
 
+* 【2026-12-12】[KyleBeep / Legacy-Connector](https://github.com/KyleBeep/Legacy-Connector) - Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.2, 1.4.7, 1.20.1 and Beta 1.7.3 (alpha). Translated at load time.
 * 【2026-12-10】[LiteLDev / LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - The launcher for Minecraft: Bedrock Edition on Android
 * 【2026-12-09】[ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) - Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 * 【2026-12-08】[SysAdminDoc / HushGram](https://github.com/SysAdminDoc/HushGram) - HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73.
@@ -135,6 +137,8 @@
 
 ## Javascript
 
+* 【2026-12-12】[bohr109 / cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) - Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.
+* 【2026-12-12】[piotrmocko / mzd-v74-tweaks](https://github.com/piotrmocko/mzd-v74-tweaks) - Modifications of Mazda MZD Connect infotainment system version 74.00.324
 * 【2026-12-10】[rorygallagher2024 / glasshouse](https://github.com/rorygallagher2024/glasshouse) - For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.
 * 【2026-11-08】[babygoton / WorkDaddy](https://github.com/babygoton/WorkDaddy) - WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。
 * 【2026-11-08】[cobusgreyling / grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a catalog you can paste into Grok Bot today.
@@ -162,6 +166,7 @@
 
 ## Go
 
+* 【2026-12-12】[wpsec / ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) - AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。
 * 【2026-12-11】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 * 【2026-12-11】[HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
 * 【2026-12-11】[RuoJi6 / ARTEX](https://github.com/RuoJi6/ARTEX) - Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
@@ -202,6 +207,7 @@
 
 ## C
 
+* 【2026-12-12】[isod89 / sloop-fm1](https://github.com/isod89/sloop-fm1) - A live groovebox firmware for the M-VAVE FM-1
 * 【2026-12-10】[bmdhacks / malisx2](https://github.com/bmdhacks/malisx2) - Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
 * 【2026-12-09】[dikeckaan / mu300-linux](https://github.com/dikeckaan/mu300-linux) - Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
 * 【2026-12-09】[armory3d / armory](https://github.com/armory3d/armory) - 3D Graphics Creation Tools
@@ -227,6 +233,7 @@
 
 ## C++
 
+* 【2026-12-12】[SunshineStream / Sunshine](https://github.com/SunshineStream/Sunshine) - Self-hosted game stream host for Moonlight.
 * 【2026-12-10】[LingCore / WinShun](https://github.com/LingCore/WinShun) - Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
 * 【2026-12-08】[phforner0 / Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) - Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
 * 【2026-12-08】[incoai / splash](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.
@@ -267,6 +274,9 @@
 
 ## C#
 
+* 【2026-12-12】[jakobkhansen / SilksongAndroid](https://github.com/jakobkhansen/SilksongAndroid) - Hollow Knight: Silksong Dual-Screen Android port (+Steam/GoG integration)
+* 【2026-12-12】[nats-io / nats.net](https://github.com/nats-io/nats.net) - Async .NET client for NATS: pub/sub, request/reply, JetStream, KV, Object Store, Services
+* 【2026-12-12】[FroggMaster / CreamInstaller](https://github.com/FroggMaster/CreamInstaller) - Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related DLL locations on the user's computer, parses SteamCMD, Steam Store and Epic Games Store for user-selected games' DLCs, then provides a very simple graphical interface utilizing the gathered information for the maintenance of DLC unlockers.
 * 【2026-12-11】[reply-team / jason-ai](https://github.com/reply-team/jason-ai) - Open-source AI SDR by Reply.io that runs inside the AI agent you already use, such as Claude Code or Codex. Finds prospects, writes and follows up on cold email and LinkedIn, and every message waits for your approval until you say otherwise. Local-first, MIT, no model API key.
 * 【2026-12-11】[Sonder9999 / better-petit-planet](https://github.com/Sonder9999/better-petit-planet) - BetterPP 更好的星布谷地 — 《星布谷地》(Petit Planet) 免费开源桌面工具箱：自动拾取、好星友市集、Gameta百科图鉴、MIDI自动演奏与悬浮谱面、YOLO11自动钓鱼/砍树/采花、地图扫描
 * 【2026-12-10】[KnifeLemon / Filee](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
@@ -289,6 +299,7 @@
 
 ## Html
 
+* 【2026-12-12】[Vxtzq / CrowdGPT](https://github.com/Vxtzq/CrowdGPT) - CrowdGPT is an opensource framework that aims to train AI without any datacenters
 * 【2026-12-11】[nautilus-os / GUST](https://github.com/nautilus-os/GUST) - GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It's a fully static, single HTML file, which allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website. Join the Discord! https://discord.gg/Vvwf4rT5uF
 * 【2026-12-10】[open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
 * 【2026-12-09】[Ale7208 / Geometry-Dash-Webport](https://github.com/Ale7208/Geometry-Dash-Webport) - Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.
@@ -326,6 +337,8 @@
 
 ## Unknown
 
+* 【2026-12-12】[XiaomingX / indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀
+* 【2026-12-12】[smixs / visual-skills](https://github.com/smixs/visual-skills) - AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.
 * 【2026-12-11】[speedyapply / 2027-SWE-College-Jobs](https://github.com/speedyapply/2027-SWE-College-Jobs) - 2027 SWE internship & new graduate job list updated daily
 * 【2026-12-11】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
 * 【2026-12-10】[robzilla10001 / SwitchPorts](https://github.com/robzilla10001/SwitchPorts) - List of Software Ported to Nintendo Switch
