@@ -8,6 +8,7 @@
 
 ## All language
 
+* 【2026-12-15】[danieldaeschle / rusty-teams](https://github.com/danieldaeschle/rusty-teams) - A fast, native Microsoft Teams chat client.
 * 【2026-12-14】[horizon-rust / horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.3 rewritten in Rust.
 * 【2026-12-12】[twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 * 【2026-12-11】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
@@ -62,6 +63,9 @@
 
 ## Java
 
+* 【2026-12-15】[terrakube-io / terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
+* 【2026-12-15】[microsoft / copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
+* 【2026-12-15】[SysAdminDoc / HushFacebook](https://github.com/SysAdminDoc/HushFacebook) - Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
 * 【2026-12-14】[hxreborn / morphe-patches](https://github.com/hxreborn/morphe-patches) - 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 * 【2026-12-14】[MorpheApp / morphe-patches](https://github.com/MorpheApp/morphe-patches) - Morphe Patches
 * 【2026-12-13】[xwtk / hmg_nemesis](https://github.com/xwtk/hmg_nemesis) - Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.
@@ -178,6 +182,8 @@
 
 ## Go
 
+* 【2026-12-15】[jiwoochris / artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+* 【2026-12-15】[razeencheng / iosbackup](https://github.com/razeencheng/iosbackup) - A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。
 * 【2026-12-14】[HuskerMinion / techo5](https://github.com/HuskerMinion/techo5) - Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
 * 【2026-12-13】[d2lang / d2](https://github.com/d2lang/d2) - D2 is a modern diagram scripting language that turns text to diagrams.
 * 【2026-12-12】[wpsec / ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) - AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。
@@ -221,6 +227,8 @@
 
 ## C
 
+* 【2026-12-15】[shirudo-dev / shirudo](https://github.com/shirudo-dev/shirudo) - eBPF-based security platform
+* 【2026-12-15】[PureDarwin / PureDarwin](https://github.com/PureDarwin/PureDarwin) - Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 * 【2026-12-14】[iDroid-Project / openiBoot](https://github.com/iDroid-Project/openiBoot) - Collaborative development of openiBoot for the iDroid Project
 * 【2026-12-14】[daijro / camoucat](https://github.com/daijro/camoucat) - 🐱 Anti-detect browser based on Mozilla's Firefox
 * 【2026-12-14】[X-F1REBALL-X / HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) - Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5
@@ -250,6 +258,7 @@
 
 ## C++
 
+* 【2026-12-15】[DanielSWolf / rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) - Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.
 * 【2026-12-14】[NuoRan / GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.
 * 【2026-12-14】[mw00 / project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
 * 【2026-12-14】[nyosegawa / speech.cpp](https://github.com/nyosegawa/speech.cpp) - Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.
@@ -296,6 +305,7 @@
 
 ## C#
 
+* 【2026-12-15】[VlcekM / MeitouClient](https://github.com/VlcekM/MeitouClient) - Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 * 【2026-12-14】[MrJackSpade / SuperMetroidDecomp](https://github.com/MrJackSpade/SuperMetroidDecomp) - 
 * 【2026-12-14】[TelegramMessenger / Unigram](https://github.com/TelegramMessenger/Unigram) - Telegram for Windows
 * 【2026-12-13】[selvoxel / corestrap](https://github.com/selvoxel/corestrap) - An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)
