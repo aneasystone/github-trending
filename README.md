@@ -8,6 +8,7 @@
 
 ## All language
 
+* 【2026-12-16】[Zaneris / passenger](https://github.com/Zaneris/passenger) - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 * 【2026-12-15】[danieldaeschle / rusty-teams](https://github.com/danieldaeschle/rusty-teams) - A fast, native Microsoft Teams chat client.
 * 【2026-12-14】[horizon-rust / horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.3 rewritten in Rust.
 * 【2026-12-12】[twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
@@ -63,6 +64,8 @@
 
 ## Java
 
+* 【2026-12-16】[TelegramMessenger / Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) - Telegram for Android source
+* 【2026-12-16】[xD3I / PZ_Optimization](https://github.com/xD3I/PZ_Optimization) - Project Zomboid Build 42 performance work: class overrides, harness, findings
 * 【2026-12-15】[terrakube-io / terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
 * 【2026-12-15】[microsoft / copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 * 【2026-12-15】[SysAdminDoc / HushFacebook](https://github.com/SysAdminDoc/HushFacebook) - Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
@@ -148,6 +151,8 @@
 
 ## Javascript
 
+* 【2026-12-16】[jonobr1 / two.js](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web
+* 【2026-12-16】[mattdesl / gifenc](https://github.com/mattdesl/gifenc) - fast GIF encoding
 * 【2026-12-14】[S4YN3X / F_ckCensor](https://github.com/S4YN3X/F_ckCensor) - Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы
 * 【2026-12-14】[ANDRETRIPOL / OpenGhost](https://github.com/ANDRETRIPOL/OpenGhost) - Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.
 * 【2026-12-14】[pacocartones / free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) - A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.
@@ -182,6 +187,8 @@
 
 ## Go
 
+* 【2026-12-16】[misakano7545 / workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) - 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
+* 【2026-12-16】[yreidev / workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel) - 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。
 * 【2026-12-15】[jiwoochris / artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 * 【2026-12-15】[razeencheng / iosbackup](https://github.com/razeencheng/iosbackup) - A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。
 * 【2026-12-14】[HuskerMinion / techo5](https://github.com/HuskerMinion/techo5) - Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
@@ -305,6 +312,7 @@
 
 ## C#
 
+* 【2026-12-16】[Facepunch / sbox-mounts](https://github.com/Facepunch/sbox-mounts) - 
 * 【2026-12-15】[VlcekM / MeitouClient](https://github.com/VlcekM/MeitouClient) - Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 * 【2026-12-14】[MrJackSpade / SuperMetroidDecomp](https://github.com/MrJackSpade/SuperMetroidDecomp) - 
 * 【2026-12-14】[TelegramMessenger / Unigram](https://github.com/TelegramMessenger/Unigram) - Telegram for Windows
@@ -336,6 +344,7 @@
 
 ## Html
 
+* 【2026-12-16】[deanpeters / Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
 * 【2026-12-14】[UnderleveledBuilder / awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) - AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts
 * 【2026-12-12】[Vxtzq / CrowdGPT](https://github.com/Vxtzq/CrowdGPT) - CrowdGPT is an opensource framework that aims to train AI without any datacenters
 * 【2026-12-11】[nautilus-os / GUST](https://github.com/nautilus-os/GUST) - GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It's a fully static, single HTML file, which allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website. Join the Discord! https://discord.gg/Vvwf4rT5uF
@@ -363,6 +372,7 @@
 
 ## Css
 
+* 【2026-12-16】[jxl-community / jxl-community.github.io](https://github.com/jxl-community/jxl-community.github.io) - JPEG XL community website
 * 【2026-12-08】[Adapta-Projects / Adapta-Colorpack](https://github.com/Adapta-Projects/Adapta-Colorpack) - Modified version of Adapta Theme created by Adapta Project
 * 【2026-12-08】[jakubkozera / vsc-csharp-dev-tools](https://github.com/jakubkozera/vsc-csharp-dev-tools) - C# Dev Tools: A comprehensive VS Code extension that provides Solution Explorer functionality for .NET projects with file template support and code analysis features.
 * 【2026-10-30】[lestercorderomurillo / macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) - MacOS Tahoe Liquid Glass Theme for KDE Plasma 6.7/6.8+
@@ -375,6 +385,8 @@
 
 ## Unknown
 
+* 【2026-12-16】[yangbin1322 / hongguo-player](https://github.com/yangbin1322/hongguo-player) - 红果短剧电脑版 · 不用安卓模拟器，直接在 Windows / macOS 上刷红果短剧 · 国内下载: hongguo.235698.xyz · 打不开用蓝奏云 (无需密码): wwalp.lanzout.com/b0rbj88ji
+* 【2026-12-16】[Ryze-AI-Adgent / marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) - Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
 * 【2026-12-14】[JoasASantos / Offensive-Security-AI-Models](https://github.com/JoasASantos/Offensive-Security-AI-Models) - Uncensored AI models or those fine-tuned for cybersecurity tasks.
 * 【2026-12-14】[yihui-dev / awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) - A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
 * 【2026-12-12】[XiaomingX / indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀
