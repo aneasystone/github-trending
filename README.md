@@ -91,6 +91,7 @@
 
 ## Python
 
+* 【2026-12-18】[Wan-Video / Wan2.1](https://github.com/Wan-Video/Wan2.1) - Wan: Open and Advanced Large-Scale Video Generative Models
 * 【2026-12-14】[Jakeschincariol / youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
 * 【2026-12-14】[microsoft / TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents
 * 【2026-12-13】[Wan-Video / Wan2.2](https://github.com/Wan-Video/Wan2.2) - Wan: Open and Advanced Large-Scale Video Generative Models
@@ -151,6 +152,10 @@
 
 ## Javascript
 
+* 【2026-12-18】[openai / community-plugins](https://github.com/openai/community-plugins) - 
+* 【2026-12-18】[soumatheusgomes / vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) - A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.
+* 【2026-12-18】[jaisurya-dev-art / rigby2d](https://github.com/jaisurya-dev-art/rigby2d) - Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs
+* 【2026-12-18】[HiveForensics-AI / knolo-core](https://github.com/HiveForensics-AI/knolo-core) - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
 * 【2026-12-16】[jonobr1 / two.js](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web
 * 【2026-12-16】[mattdesl / gifenc](https://github.com/mattdesl/gifenc) - fast GIF encoding
 * 【2026-12-14】[S4YN3X / F_ckCensor](https://github.com/S4YN3X/F_ckCensor) - Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы
@@ -234,6 +239,8 @@
 
 ## C
 
+* 【2026-12-18】[wasm-micro-runtime / wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) - WebAssembly Micro Runtime (WAMR)
+* 【2026-12-18】[Revivedx / SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) - Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
 * 【2026-12-15】[shirudo-dev / shirudo](https://github.com/shirudo-dev/shirudo) - eBPF-based security platform
 * 【2026-12-15】[PureDarwin / PureDarwin](https://github.com/PureDarwin/PureDarwin) - Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 * 【2026-12-14】[iDroid-Project / openiBoot](https://github.com/iDroid-Project/openiBoot) - Collaborative development of openiBoot for the iDroid Project
@@ -265,6 +272,7 @@
 
 ## C++
 
+* 【2026-12-18】[LTSharpe / OblivionRemasteredPerformanceFix](https://github.com/LTSharpe/OblivionRemasteredPerformanceFix) - Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.
 * 【2026-12-15】[DanielSWolf / rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) - Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.
 * 【2026-12-14】[NuoRan / GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.
 * 【2026-12-14】[mw00 / project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
@@ -372,6 +380,7 @@
 
 ## Css
 
+* 【2026-12-18】[B00merang-Project / Windows-10-Dark](https://github.com/B00merang-Project/Windows-10-Dark) - Dark variant of Windows 10 theme
 * 【2026-12-16】[jxl-community / jxl-community.github.io](https://github.com/jxl-community/jxl-community.github.io) - JPEG XL community website
 * 【2026-12-08】[Adapta-Projects / Adapta-Colorpack](https://github.com/Adapta-Projects/Adapta-Colorpack) - Modified version of Adapta Theme created by Adapta Project
 * 【2026-12-08】[jakubkozera / vsc-csharp-dev-tools](https://github.com/jakubkozera/vsc-csharp-dev-tools) - C# Dev Tools: A comprehensive VS Code extension that provides Solution Explorer functionality for .NET projects with file template support and code analysis features.
