@@ -8,6 +8,7 @@
 
 ## All language
 
+* 【2026-12-23】[nextlevelbuilder / ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 * 【2026-12-22】[anomalyco / rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 * 【2026-12-21】[ag-ui-protocol / ag-ui](https://github.com/ag-ui-protocol/ag-ui) - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 * 【2026-12-21】[openhackai / OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
@@ -71,6 +72,7 @@
 
 ## Java
 
+* 【2026-12-23】[apache / maven-surefire](https://github.com/apache/maven-surefire) - Apache Maven Surefire
 * 【2026-12-22】[simbasjungles / free-my-tv](https://github.com/simbasjungles/free-my-tv) - A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
 * 【2026-12-22】[dromara / fast-request](https://github.com/dromara/fast-request) - IntelliJ IDEA plugin Fast Request
 * 【2026-12-21】[apache / nullaway](https://github.com/apache/nullaway) - A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
@@ -102,6 +104,7 @@
 
 ## Python
 
+* 【2026-12-23】[QwenLM / Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
 * 【2026-12-22】[lcy362 / agnes-video-generator](https://github.com/lcy362/agnes-video-generator) - Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
 * 【2026-12-22】[NVIDIA / NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 * 【2026-12-21】[kalil0321 / reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
@@ -170,6 +173,7 @@
 
 ## Javascript
 
+* 【2026-12-23】[wheresryan22 / anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 * 【2026-12-22】[InukaAsith / TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 * 【2026-12-21】[aston314 / hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) - 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.
 * 【2026-12-20】[helloyanis / age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) - Extension to bypass age verification on some websites
@@ -213,6 +217,8 @@
 
 ## Go
 
+* 【2026-12-23】[aoci-spec / aoci-code](https://github.com/aoci-spec/aoci-code) - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
+* 【2026-12-23】[armanlife / arman-vpn-client](https://github.com/armanlife/arman-vpn-client) - Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 * 【2026-12-21】[Silo-Server / silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
 * 【2026-12-21】[Azure / AgentBaker](https://github.com/Azure/AgentBaker) - Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.
 * 【2026-12-20】[krishnassh / gophertube](https://github.com/krishnassh/gophertube) - A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.
@@ -267,6 +273,8 @@
 
 ## C
 
+* 【2026-12-23】[AOMediaCodec / SVT-AV2](https://github.com/AOMediaCodec/SVT-AV2) - SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.
+* 【2026-12-23】[Zagitta / gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 * 【2026-12-22】[onomondo / onomondo-uicc](https://github.com/onomondo/onomondo-uicc) - Onomondo UICC - a software implementation of SIM/UICC/USIM
 * 【2026-12-21】[martin-ger / esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32
 * 【2026-12-20】[ESPARGOS / esp-sdr](https://github.com/ESPARGOS/esp-sdr) - ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
@@ -356,6 +364,7 @@
 
 ## C#
 
+* 【2026-12-23】[OnurGumus / zero-csharp](https://github.com/OnurGumus/zero-csharp) - 
 * 【2026-12-22】[bulaofen0036-coder / TIA_Portal_Openness_MCP](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP) - Drive Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) from any MCP client — create projects, generate PLC & HMI, compile & diagnose. Prebuilt runtime, no Openness coding required.
 * 【2026-12-20】[Fable2Recomp / Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) - A Fable 2 & 3 Remake
 * 【2026-12-16】[Facepunch / sbox-mounts](https://github.com/Facepunch/sbox-mounts) - 
