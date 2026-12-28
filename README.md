@@ -8,6 +8,8 @@
 
 ## All language
 
+* 【2026-12-28】[HeyPuter / everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
+* 【2026-12-28】[lusor-ai / lusor](https://github.com/lusor-ai/lusor) - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 * 【2026-12-26】[ccch1mneyyy / dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 * 【2026-12-26】[ccch1mneyyy / dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 * 【2026-12-25】[google-gemini / demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
@@ -78,6 +80,7 @@
 
 ## Java
 
+* 【2026-12-28】[MostafaXS1 / artcraft-android](https://github.com/MostafaXS1/artcraft-android) - 
 * 【2026-12-23】[apache / maven-surefire](https://github.com/apache/maven-surefire) - Apache Maven Surefire
 * 【2026-12-22】[simbasjungles / free-my-tv](https://github.com/simbasjungles/free-my-tv) - A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
 * 【2026-12-22】[dromara / fast-request](https://github.com/dromara/fast-request) - IntelliJ IDEA plugin Fast Request
@@ -110,6 +113,8 @@
 
 ## Python
 
+* 【2026-12-28】[DenisSergeevitch / ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
+* 【2026-12-28】[deepspeedai / DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
 * 【2026-12-27】[mattprusak / autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
 * 【2026-12-27】[googlecolab / colab-mcp](https://github.com/googlecolab/colab-mcp) - An MCP server for interacting with Google Colab
 * 【2026-12-27】[yushui2022 / Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
@@ -294,6 +299,8 @@
 
 ## C
 
+* 【2026-12-28】[Cyridd / cmpunlocker](https://github.com/Cyridd/cmpunlocker) - Unlock the NVIDIA CMP 40HX on Linux and Windows: RT cores, Tensor/compute, PCIe Gen3 x16, display outputs (DP + DVI-D), +2 SM, 8 GiB ReBAR and a Vulkan slowdown fix. No VBIOS flashing.
+* 【2026-12-28】[ps5-payload-dev / sdk](https://github.com/ps5-payload-dev/sdk) - An SDK for PS5 payloads that uses dynamic linking
 * 【2026-12-27】[mamcjr / BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
 * 【2026-12-26】[smartdns / smartdns](https://github.com/smartdns/smartdns) - A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。
 * 【2026-12-25】[EthanArbuckle / fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) - Offline FairPlay App Store IPA decryption with independent key derivation
@@ -336,6 +343,8 @@
 
 ## C++
 
+* 【2026-12-28】[keepvaibin / nebula](https://github.com/keepvaibin/nebula) - A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.
+* 【2026-12-28】[bpx03 / QEngine](https://github.com/bpx03/QEngine) - Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.
 * 【2026-12-27】[ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.
 * 【2026-12-27】[EstebanPdN / twilight-princess-3d](https://github.com/EstebanPdN/twilight-princess-3d) - Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.
 * 【2026-12-25】[islandmed / SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
@@ -391,6 +400,7 @@
 
 ## C#
 
+* 【2026-12-28】[Hydrogen-Peroxide / PCL-Symbio-Edition](https://github.com/Hydrogen-Peroxide/PCL-Symbio-Edition) - 基于 PCL-CE 的第三方 Minecraft 启动器，新增基岩版管理、实例隔离与资源下载功能
 * 【2026-12-27】[Gordin / GameHelper2](https://github.com/Gordin/GameHelper2) - Overlay for Path of Exile 2
 * 【2026-12-26】[adamhathcock / sharpcompress](https://github.com/adamhathcock/sharpcompress) - SharpCompress is a fully managed C# library to deal with many compression types and formats.
 * 【2026-12-25】[BlueHeisenberg / SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
@@ -429,6 +439,8 @@
 
 ## Html
 
+* 【2026-12-28】[chenxuuu / sms_forwarding](https://github.com/chenxuuu/sms_forwarding) - 低成本硬件短信转发器，支持eSIM管理，ML307+ESP32C3。 low cost sms forwarding hardware
+* 【2026-12-28】[9929y / genai-mesh-gradient](https://github.com/9929y/genai-mesh-gradient) - GenAI Mesh Gradient: a research-informed agent skill for controllable visual generation, connecting user intent, design constraints and feedback to editable Figma gradients and SVG artwork.
 * 【2026-12-25】[Moh4696 / 300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites) - 300 hand-picked free websites across 19 categories, each with an honest one-line review.
 * 【2026-12-22】[op7418 / guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) - 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
 * 【2026-12-19】[kaankiziltug / logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
