@@ -8,6 +8,7 @@
 
 ## All language
 
+* 【2026-12-29】[thisnick / agent-wechat](https://github.com/thisnick/agent-wechat) - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 * 【2026-12-28】[HeyPuter / everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
 * 【2026-12-28】[lusor-ai / lusor](https://github.com/lusor-ai/lusor) - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 * 【2026-12-26】[ccch1mneyyy / dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
@@ -192,6 +193,8 @@
 
 ## Javascript
 
+* 【2026-12-29】[DaxPerera / after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) - MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.
+* 【2026-12-29】[pmndrs / postprocessing](https://github.com/pmndrs/postprocessing) - A post processing library for three.js.
 * 【2026-12-27】[aliyun / ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) - A practical guide to building enterprise AI agents across their full lifecycle.
 * 【2026-12-27】[MyLuxy / overdrive](https://github.com/MyLuxy/overdrive) - Overdrive, a PS5 homebrew game store with 3,000+ games.
 * 【2026-12-26】[lemomo-ai / lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
@@ -242,6 +245,8 @@
 
 ## Go
 
+* 【2026-12-29】[2hjaito / davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
+* 【2026-12-29】[zts212653 / clowder-ai](https://github.com/zts212653/clowder-ai) - Build AI teams, not just agents. Hard rails, soft power, shared mission.
 * 【2026-12-26】[margbug01 / OpenBar](https://github.com/margbug01/OpenBar) - OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
 * 【2026-12-23】[aoci-spec / aoci-code](https://github.com/aoci-spec/aoci-code) - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
 * 【2026-12-23】[armanlife / arman-vpn-client](https://github.com/armanlife/arman-vpn-client) - Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
@@ -343,6 +348,8 @@
 
 ## C++
 
+* 【2026-12-29】[XRPLF / xrpld](https://github.com/XRPLF/xrpld) - Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++
+* 【2026-12-29】[Sq00ky / Supra-iDrive6-Android-Auto](https://github.com/Sq00ky/Supra-iDrive6-Android-Auto) - This repo contains code to run natively on BMWs iDrive6 and the J29 Toyota Supra.
 * 【2026-12-28】[keepvaibin / nebula](https://github.com/keepvaibin/nebula) - A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.
 * 【2026-12-28】[bpx03 / QEngine](https://github.com/bpx03/QEngine) - Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.
 * 【2026-12-27】[ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.
@@ -439,6 +446,8 @@
 
 ## Html
 
+* 【2026-12-29】[hades217 / awesome-ai](https://github.com/hades217/awesome-ai) - A curated list of artificial intelligence resources (Courses, Tools, App, Open Source Project)
+* 【2026-12-29】[cdyforever / how-to-live-better](https://github.com/cdyforever/how-to-live-better) - 《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线
 * 【2026-12-28】[chenxuuu / sms_forwarding](https://github.com/chenxuuu/sms_forwarding) - 低成本硬件短信转发器，支持eSIM管理，ML307+ESP32C3。 low cost sms forwarding hardware
 * 【2026-12-28】[9929y / genai-mesh-gradient](https://github.com/9929y/genai-mesh-gradient) - GenAI Mesh Gradient: a research-informed agent skill for controllable visual generation, connecting user intent, design constraints and feedback to editable Figma gradients and SVG artwork.
 * 【2026-12-25】[Moh4696 / 300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites) - 300 hand-picked free websites across 19 categories, each with an honest one-line review.
