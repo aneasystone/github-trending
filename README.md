@@ -8,6 +8,7 @@
 
 ## All language
 
+* 【2026-12-30】[shinyobjectz / raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
 * 【2026-12-29】[thisnick / agent-wechat](https://github.com/thisnick/agent-wechat) - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 * 【2026-12-28】[HeyPuter / everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
 * 【2026-12-28】[lusor-ai / lusor](https://github.com/lusor-ai/lusor) - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
@@ -81,6 +82,7 @@
 
 ## Java
 
+* 【2026-12-30】[DIGI-UW / OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) - OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.
 * 【2026-12-28】[MostafaXS1 / artcraft-android](https://github.com/MostafaXS1/artcraft-android) - 
 * 【2026-12-23】[apache / maven-surefire](https://github.com/apache/maven-surefire) - Apache Maven Surefire
 * 【2026-12-22】[simbasjungles / free-my-tv](https://github.com/simbasjungles/free-my-tv) - A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
@@ -114,6 +116,7 @@
 
 ## Python
 
+* 【2026-12-30】[MatthewPDingle / GTOpen](https://github.com/MatthewPDingle/GTOpen) - GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.
 * 【2026-12-28】[DenisSergeevitch / ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
 * 【2026-12-28】[deepspeedai / DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
 * 【2026-12-27】[mattprusak / autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
@@ -193,6 +196,7 @@
 
 ## Javascript
 
+* 【2026-12-30】[kingcharleslzy-ai / dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) - dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 * 【2026-12-29】[DaxPerera / after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) - MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.
 * 【2026-12-29】[pmndrs / postprocessing](https://github.com/pmndrs/postprocessing) - A post processing library for three.js.
 * 【2026-12-27】[aliyun / ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) - A practical guide to building enterprise AI agents across their full lifecycle.
@@ -245,6 +249,7 @@
 
 ## Go
 
+* 【2026-12-30】[t8y2 / motty](https://github.com/t8y2/motty) - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 * 【2026-12-29】[2hjaito / davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
 * 【2026-12-29】[zts212653 / clowder-ai](https://github.com/zts212653/clowder-ai) - Build AI teams, not just agents. Hard rails, soft power, shared mission.
 * 【2026-12-26】[margbug01 / OpenBar](https://github.com/margbug01/OpenBar) - OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
@@ -304,6 +309,8 @@
 
 ## C
 
+* 【2026-12-30】[EchoStretch / ps5-app-dumper](https://github.com/EchoStretch/ps5-app-dumper) - 
+* 【2026-12-30】[vladelaina / BongoCat](https://github.com/vladelaina/BongoCat) - 🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk
 * 【2026-12-28】[Cyridd / cmpunlocker](https://github.com/Cyridd/cmpunlocker) - Unlock the NVIDIA CMP 40HX on Linux and Windows: RT cores, Tensor/compute, PCIe Gen3 x16, display outputs (DP + DVI-D), +2 SM, 8 GiB ReBAR and a Vulkan slowdown fix. No VBIOS flashing.
 * 【2026-12-28】[ps5-payload-dev / sdk](https://github.com/ps5-payload-dev/sdk) - An SDK for PS5 payloads that uses dynamic linking
 * 【2026-12-27】[mamcjr / BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
@@ -407,6 +414,7 @@
 
 ## C#
 
+* 【2026-12-30】[FPNDev / wpods](https://github.com/FPNDev/wpods) - A free, open-source app that brings your AirPods' features to Windows 10 and 11.
 * 【2026-12-28】[Hydrogen-Peroxide / PCL-Symbio-Edition](https://github.com/Hydrogen-Peroxide/PCL-Symbio-Edition) - 基于 PCL-CE 的第三方 Minecraft 启动器，新增基岩版管理、实例隔离与资源下载功能
 * 【2026-12-27】[Gordin / GameHelper2](https://github.com/Gordin/GameHelper2) - Overlay for Path of Exile 2
 * 【2026-12-26】[adamhathcock / sharpcompress](https://github.com/adamhathcock/sharpcompress) - SharpCompress is a fully managed C# library to deal with many compression types and formats.
